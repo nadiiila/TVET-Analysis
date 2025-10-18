@@ -1,0 +1,937 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2024.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`</File>
+          <FormatSpecificOptions>
+            <FirstRowData>False</FirstRowData>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Accredited_Centers_Dataset_2021_Single_Field.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Center ID" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Center Name" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Center Address" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Quality Rating" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="TVET Field Offered" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2023_Single_Field.xlsx|||`Sheet1$`</File>
+          <FormatSpecificOptions>
+            <FirstRowData>False</FirstRowData>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Accredited_Centers_Dataset_2023_Single_Field.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Center ID" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2023_Single_Field.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Center Name" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2023_Single_Field.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Center Address" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2023_Single_Field.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Quality Rating" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2023_Single_Field.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="TVET Field Offered" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2023_Single_Field.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2025_Single_Field.xlsx|||`Sheet1$`</File>
+          <FormatSpecificOptions>
+            <FirstRowData>False</FirstRowData>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Accredited_Centers_Dataset_2025_Single_Field.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Center ID" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2025_Single_Field.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Center Name" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2025_Single_Field.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Center Address" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2025_Single_Field.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Quality Rating" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2025_Single_Field.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="TVET Field Offered" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2025_Single_Field.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="150" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="150" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="29">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="150" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="33">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="342" y="102" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Center ID" />
+            <Field field="Center Name" />
+            <Field field="Center Address" />
+            <Field field="Quality Rating" />
+            <Field field="TVET Field Offered" />
+            <Field field="Year" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="Center ID" />
+            <Field field="Center Name" />
+            <Field field="Center Address" />
+            <Field field="Quality Rating" />
+            <Field field="TVET Field Offered" />
+            <Field field="Year" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="True" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Left_Center ID" selected="True" input="Left_" />
+                <SelectField field="Left_Center Name" selected="True" input="Left_" />
+                <SelectField field="Left_Center Address" selected="True" input="Left_" />
+                <SelectField field="Left_Quality Rating" selected="True" input="Left_" />
+                <SelectField field="Left_TVET Field Offered" selected="True" input="Left_" />
+                <SelectField field="Left_Year" selected="True" input="Left_" />
+                <SelectField field="Right_Center ID" selected="False" rename="Right_Center ID" input="Right_" />
+                <SelectField field="Right_Center Name" selected="False" rename="Right_Center Name" input="Right_" />
+                <SelectField field="Right_Center Address" selected="False" rename="Right_Center Address" input="Right_" />
+                <SelectField field="Right_Quality Rating" selected="False" rename="Right_Quality Rating" input="Right_" />
+                <SelectField field="Right_TVET Field Offered" selected="False" rename="Right_TVET Field Offered" input="Right_" />
+                <SelectField field="Right_Year" selected="False" rename="Right_Year" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="36">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="510" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <AutoResetMode>ByName</AutoResetMode>
+          <MultiMetaInfo>
+            <MetaInfo name="#1">
+              <RecordInfo>
+                <Field name="Center ID" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="Double" column="1" />
+                <Field name="Center Name" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="2" />
+                <Field name="Center Address" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="3" />
+                <Field name="Quality Rating" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="4" />
+                <Field name="TVET Field Offered" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="5" />
+                <Field name="Year" size="2147483647" source="Formula: 2021" type="V_String" column="6" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo name="#2">
+              <RecordInfo>
+                <Field name="Center ID" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="Double" column="1" />
+                <Field name="Center Name" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="2" />
+                <Field name="Center Address" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="3" />
+                <Field name="Quality Rating" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="4" />
+                <Field name="TVET Field Offered" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2021_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="5" />
+                <Field name="Year" size="2147483647" source="Formula: 2021" type="V_String" column="6" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo name="#3">
+              <RecordInfo>
+                <Field name="Center ID" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2023_Single_Field.xlsx|||`Sheet1$`" type="Double" column="1" />
+                <Field name="Center Name" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2023_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="2" />
+                <Field name="Center Address" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2023_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="3" />
+                <Field name="Quality Rating" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2023_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="4" />
+                <Field name="TVET Field Offered" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2023_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="5" />
+                <Field name="Year" size="2147483647" source="Formula: 2023" type="V_String" column="6" />
+              </RecordInfo>
+            </MetaInfo>
+          </MultiMetaInfo>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ManualDelayed</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="39">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="558" y="138" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Center ID" />
+            <Field field="Center Name" />
+            <Field field="Center Address" />
+            <Field field="Quality Rating" />
+            <Field field="TVET Field Offered" />
+            <Field field="Year" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="Center ID" />
+            <Field field="Center Name" />
+            <Field field="Center Address" />
+            <Field field="Quality Rating" />
+            <Field field="TVET Field Offered" />
+            <Field field="Year" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Left_Right_Year" selected="True" rename="Left_Right_Year" input="Left_" />
+                <SelectField field="Right_Center ID" selected="False" rename="Right_Center ID" input="Right_" />
+                <SelectField field="Right_Center Name" selected="False" rename="Right_Center Name" input="Right_" />
+                <SelectField field="Right_Center Address" selected="False" rename="Right_Center Address" input="Right_" />
+                <SelectField field="Right_Quality Rating" selected="False" rename="Right_Quality Rating" input="Right_" />
+                <SelectField field="Right_TVET Field Offered" selected="False" rename="Right_TVET Field Offered" input="Right_" />
+                <SelectField field="Right_Year" selected="True" rename="Right_Year" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="40">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="690" y="138" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <AutoResetMode>ByName</AutoResetMode>
+          <MultiMetaInfo>
+            <MetaInfo name="#1">
+              <RecordInfo>
+                <Field name="Center ID" source="File: (Multiple Sources)" type="Double" column="1" />
+                <Field name="Center Name" size="255" source="File: (Multiple Sources)" type="V_String" column="2" />
+                <Field name="Center Address" size="255" source="File: (Multiple Sources)" type="V_String" column="3" />
+                <Field name="Quality Rating" size="255" source="File: (Multiple Sources)" type="V_String" column="4" />
+                <Field name="TVET Field Offered" size="255" source="File: (Multiple Sources)" type="V_String" column="5" />
+                <Field name="Year" size="2147483647" source="Formula: (Multiple Sources)" type="V_String" column="6" />
+                <Field name="Left_Right_Year" size="2147483647" source="Formula: 2023" type="V_String" column="7" />
+                <Field name="Right_Year" size="2147483647" source="Formula: 2025" type="V_String" column="8" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo name="#2">
+              <RecordInfo>
+                <Field name="Center ID" source="File: (Multiple Sources)" type="Double" column="1" />
+                <Field name="Center Name" size="255" source="File: (Multiple Sources)" type="V_String" column="2" />
+                <Field name="Center Address" size="255" source="File: (Multiple Sources)" type="V_String" column="3" />
+                <Field name="Quality Rating" size="255" source="File: (Multiple Sources)" type="V_String" column="4" />
+                <Field name="TVET Field Offered" size="255" source="File: (Multiple Sources)" type="V_String" column="5" />
+                <Field name="Year" size="2147483647" source="Formula: (Multiple Sources)" type="V_String" column="6" />
+                <Field name="Right_Year" size="2147483647" source="Formula: 2023" type="V_String" column="8" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo name="#3">
+              <RecordInfo>
+                <Field name="Center ID" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2025_Single_Field.xlsx|||`Sheet1$`" type="Double" column="1" />
+                <Field name="Center Name" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2025_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="2" />
+                <Field name="Center Address" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2025_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="3" />
+                <Field name="Quality Rating" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2025_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="4" />
+                <Field name="TVET Field Offered" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Accredited_Centers_Dataset_2025_Single_Field.xlsx|||`Sheet1$`" type="V_String" column="5" />
+                <Field name="Year" size="2147483647" source="Formula: 2025" type="V_String" column="6" />
+              </RecordInfo>
+            </MetaInfo>
+          </MultiMetaInfo>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ManualDelayed</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="42">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="474" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Final_Adjusted_TVET_Job_Dataset_English.xlsx|||`Sheet1$`</File>
+          <FormatSpecificOptions>
+            <FirstRowData>False</FirstRowData>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Final_Adjusted_TVET_Job_Dataset_English.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Job ID" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Final_Adjusted_TVET_Job_Dataset_English.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="TVET Job Field" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Final_Adjusted_TVET_Job_Dataset_English.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Company Name" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Final_Adjusted_TVET_Job_Dataset_English.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Company Address" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Final_Adjusted_TVET_Job_Dataset_English.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="State" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Final_Adjusted_TVET_Job_Dataset_English.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Estimated Salary (RM)" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\Final_Adjusted_TVET_Job_Dataset_English.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="43">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="174" y="486" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="54">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="774" y="102" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\User\AppData\Local\Temp\Alteryx\Engine_30124_2cd56e5f1073447c83e91d7e18e40328_\Engine_30124_0676784ea4464150a5796a5c6d7ee9a6~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="55">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="630" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="25">C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\TVET_Students_Dataset_With_Failures_English.xlsx|||`Sheet1$`</File>
+          <FormatSpecificOptions>
+            <FirstRowData>False</FirstRowData>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>TVET_Students_Dataset_With_Failures_English.xlsx
+Query=`Sheet1$`</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Student ID" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\TVET_Students_Dataset_With_Failures_English.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Student Name" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\TVET_Students_Dataset_With_Failures_English.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Accredited Center" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\TVET_Students_Dataset_With_Failures_English.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="TVET Field" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\TVET_Students_Dataset_With_Failures_English.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="State" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\TVET_Students_Dataset_With_Failures_English.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Certificate Issuance Date" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\TVET_Students_Dataset_With_Failures_English.xlsx|||`Sheet1$`" type="V_String" />
+            <Field name="Final Grade (CGPA)" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\TVET_Students_Dataset_With_Failures_English.xlsx|||`Sheet1$`" type="Double" />
+            <Field name="Status" size="255" source="File: C:\Users\User\Desktop\Data Visualization\PMA\Dataset TVET dec2024\TVET_Students_Dataset_With_Failures_English.xlsx|||`Sheet1$`" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="56">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="162" y="630" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="57">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="270" y="558" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="True">
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_State" selected="True" rename="Right_State" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="59">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="414" y="546" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="61">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="750" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="True">
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="64">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="870" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="67">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="966" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\User\AppData\Local\Temp\Alteryx\Engine_30124_2cd56e5f1073447c83e91d7e18e40328_\Engine_30124_338b71fb0fc7432390a9bd2af6e104bf~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="71">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="642" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\User\AppData\Local\Temp\Alteryx\Engine_30124_2cd56e5f1073447c83e91d7e18e40328_\Engine_30124_e92a8da6bd6347acb06ee1d68aa71b6a~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="72">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="246" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="2025" field="Year" size="2147483647" type="V_String" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[Year = 2025
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="73">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="954" y="402" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="25">C:\Users\User\Desktop\TVET.xlsx|||Sheet1</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <PreserveFormat>False</PreserveFormat>
+            <UNCLocal>False</UNCLocal>
+            <SkipFieldNames>False</SkipFieldNames>
+            <SuppressBlankFile>False</SuppressBlankFile>
+            <OutputOption>Create</OutputOption>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>TVET.xlsx
+Query=Sheet1</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="75">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="342" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\User\AppData\Local\Temp\Alteryx\Engine_30124_2cd56e5f1073447c83e91d7e18e40328_\Engine_30124_b30ab08a7c6d417b8adfa6e6c664292f~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="70">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="234" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="2023" field="Year" size="2147483647" type="V_String" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[Year = 2023
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="69">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="234" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="2021" field="Year" size="2147483647" type="V_String" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[Year = 2021
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="29" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="Output" />
+      <Destination ToolID="69" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="70" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="29" Connection="Output" />
+      <Destination ToolID="72" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="33" Connection="Left" />
+      <Destination ToolID="36" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="33" Connection="Join" />
+      <Destination ToolID="36" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="33" Connection="Right" />
+      <Destination ToolID="36" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="36" Connection="Output" />
+      <Destination ToolID="71" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="36" Connection="Output" />
+      <Destination ToolID="39" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="72" Connection="Output" />
+      <Destination ToolID="39" Connection="Right" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="39" Connection="Join" />
+      <Destination ToolID="40" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="39" Connection="Left" />
+      <Destination ToolID="40" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="39" Connection="Right" />
+      <Destination ToolID="40" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="40" Connection="Output" />
+      <Destination ToolID="54" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="40" Connection="Output" />
+      <Destination ToolID="61" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="59" Connection="Output" />
+      <Destination ToolID="61" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="42" Connection="Output" />
+      <Destination ToolID="43" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="43" Connection="Output" />
+      <Destination ToolID="57" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="56" Connection="Output" />
+      <Destination ToolID="57" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="55" Connection="Output" />
+      <Destination ToolID="56" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="57" Connection="Left" />
+      <Destination ToolID="59" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="57" Connection="Join" />
+      <Destination ToolID="59" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="57" Connection="Right" />
+      <Destination ToolID="59" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="61" Connection="Join" />
+      <Destination ToolID="64" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="61" Connection="Left" />
+      <Destination ToolID="64" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="61" Connection="Right" />
+      <Destination ToolID="64" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="64" Connection="Output" />
+      <Destination ToolID="67" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="64" Connection="Output" />
+      <Destination ToolID="73" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="72" Connection="Output" />
+      <Destination ToolID="75" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="70" Connection="Output" />
+      <Destination ToolID="33" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="69" Connection="Output" />
+      <Destination ToolID="33" Connection="Left" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>TVET</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="9205503f-727a-42d3-a87d-92aa377195a1" />
+      <Telemetry>
+        <PreviousWorkflowId value="6d3731ba-10e3-4d5c-93ba-12cf4c2b96e1" />
+        <OriginWorkflowId value="6d3731ba-10e3-4d5c-93ba-12cf4c2b96e1" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
